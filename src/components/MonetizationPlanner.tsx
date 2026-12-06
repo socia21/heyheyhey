@@ -232,7 +232,7 @@ export const MonetizationPlanner: React.FC<MonetizationPlannerProps> = ({
             <thead>
               <tr className="border-b border-white/10 text-xs text-slate-400">
                 <th className="py-3 px-4 font-medium">Product Name</th>
-                <th className="py-3 px-4 font-medium">Conversion Driver</th>
+                <th className="py-3 px-4 font-medium">Repeat Rate</th>
                 <th className="py-3 px-4 font-medium">Effect</th>
                 <th className="py-3 px-4 font-medium text-right">Robux Price</th>
                 <th className="py-3 px-4 font-medium text-right">Trigger Effect</th>
@@ -244,8 +244,8 @@ export const MonetizationPlanner: React.FC<MonetizationPlannerProps> = ({
                   <td className="py-3.5 px-4 font-medium text-white whitespace-nowrap">
                     {dp.name}
                   </td>
-                  <td className="py-3.5 px-4 text-cyan-300 text-xs">
-                    {dp.conversionDriver}
+                  <td className="py-3.5 px-4 text-cyan-300 text-xs tabular-nums whitespace-nowrap">
+                    {Math.round(dp.repeatRatePerPlayer * 100)}% / payer
                   </td>
                   <td className="py-3.5 px-4 text-slate-300 max-w-md">
                     {dp.benefitSummary}

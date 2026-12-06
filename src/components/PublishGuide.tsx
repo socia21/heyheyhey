@@ -24,9 +24,9 @@ export const PublishGuide: React.FC = () => {
     },
     {
       num: '04',
-      title: 'Playtest City, Convoys, Properties & Multiplayer Factions',
+      title: 'Playtest Driveable Convoys, Guns, Bases & Living City',
       detail:
-        'Press F5 (Play) to watch CityBuilder construct the 800x800 stud metropolis, 12 interactive property pads, 3 faction headquarters, and 16 highway waypoints. Use Test → Start Server (2 Players) to verify faction clashes and property capture sync across clients.',
+        'Press F5 (Play) to spawn inside your Personal Command Base courtyard inside the 2200x2200 stud metropolis with Future Lighting, Atmosphere, Bloom, SunRays, and DepthOfField. Upgrade your Personal Base Lv 1–5, switch spawns between your Personal Base and 3 Fortified Faction HQs, drive 11 hyper-detailed vehicles across 5 categories along expressways and roundabouts, walk inside all 12 buildings Lv 1–5, and equip 6 detailed firearms.',
     },
   ];
 
@@ -39,7 +39,7 @@ export const PublishGuide: React.FC = () => {
               Publish Ironcrown Metro to Roblox Studio
             </h1>
             <p className="text-base text-slate-300 mt-3 max-w-2xl leading-relaxed">
-              Your complete Roblox city, convoy expansion, property tycoon, rival faction warfare, and Robux monetization codebase packages into a single native .rbxlx place file ready for immediate Studio launch.
+              Your complete 2200x2200 Roblox metropolis featuring an upgradeable Personal Command Base (Lv 1–5), 3 fortified Faction Bases with dedicated spawns, elevated expressways, 3 grand roundabouts, animated pedestrians and traffic, 11 hyper-detailed vehicles across 5 categories, 6 multi-part firearms, 12 walk-in buildings, DataStore persistence, and Robux monetization in one .rbxlx file.
             </p>
           </div>
 
@@ -52,7 +52,7 @@ export const PublishGuide: React.FC = () => {
               Download IroncrownMetro.rbxlx
             </button>
             <span className="text-xs text-slate-400">
-              Native Roblox XML Place · Includes all 9 Luau scripts + 12 Remotes
+              Native Roblox XML Place · Includes all 10 Luau scripts + 19 Remotes + Fortified Bases & Living City
             </span>
           </div>
         </div>
